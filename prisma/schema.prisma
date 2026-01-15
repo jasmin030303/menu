@@ -45,6 +45,7 @@ enum OptionType {
   EXTRA
   DRINK
 }
+
 model About {
   id          Int       @id @default(autoincrement())
   title       String
